@@ -33,6 +33,19 @@ Ton HTML est ouvert dans un navigateur, sur ordinateur puis sur téléphone, et 
 | `<div class="deco">…</div>`, `svg`, `canvas` | un bloc Code (décor) |
 | `<div data-popup id="…">` | une pop-up |
 
+## Images par défaut
+
+Page sur mesure sans photos fournies : mets ces images partout où une photo irait, comme le font les modèles de Front Design. Jamais d'image de banque (Unsplash, Pexels…), jamais de case vide ni de faux visage. Refonte : les images de la page d'origine, toutes.
+
+| Emplacement | Image |
+|---|---|
+| Accroche à côté du texte, auteur ou formateur, carte de programme, à propos | `https://frontdesign.app/placeholders/image-carre.jpg` (carré, recadrable avec `aspect-ratio` et `object-fit:cover`) |
+| Grand visuel pleine largeur, image de fond de section, vignette de vidéo, galerie | `https://frontdesign.app/placeholders/image-paysage.jpg` (16:9) |
+| Photo ronde d'un témoignage | `https://frontdesign.app/placeholders/avatar.jpg` |
+| Bande de logos (« ils nous font confiance », médias) | `https://frontdesign.app/placeholders/logo-1.png` à `logo-4.png` |
+
+Chaque image est une vraie balise `<img>` (pas un fond CSS, sauf une image de fond de section) : l'utilisateur la remplace en un clic dans l'éditeur.
+
 ## Bon à savoir
 
 - `<body>` contient des `<section>` (et les pop-ups). Une section contient une ou plusieurs `.row`.

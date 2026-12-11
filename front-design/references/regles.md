@@ -10,7 +10,7 @@ Ces règles viennent des retours répétés sur des pages ratées. Chacune a dé
 - **De l'air** : marges généreuses, largeur de lecture limitée (560 à 680 px pour le texte), espaces multiples de 8.
 - **Des formes cohérentes** : un seul arrondi pour les cartes, un seul pour les boutons, les mêmes ombres partout.
 - **Des fonds calmes** : couleurs unies, panneaux arrondis, ou un seul fond d'ambiance discret (grain léger, grille fine, nuages doux, dégradé très subtil d'une seule teinte).
-- **Des visuels vrais** : les photos et captures de l'utilisateur, en grand, bien cadrées. À défaut, des illustrations sobres en SVG ou des mini-interfaces en code, jamais une fausse photo.
+- **Des visuels vrais** : les photos et captures de l'utilisateur, en grand, bien cadrées. S'il n'en a pas donné, les **images par défaut** de Front Design à chaque emplacement de photo (accroche, auteur, avis, logos, galerie), exactement comme dans les modèles : la page arrive complète et il remplace les images dans systeme.io. Les mini-interfaces en code s'ajoutent à côté, elles ne remplacent pas les photos. Jamais de photo de banque d'images ni de visage généré.
 - **Des preuves mises en forme** : chiffres, atouts et avis dans des cartes avec icônes, en bento ou en rangées, jamais jetés en vrac.
 - **Le haut de page lisible tout de suite** : logo, menu court et bouton visibles sur un fond qui les fait ressortir.
 
